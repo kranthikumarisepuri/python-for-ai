@@ -157,7 +157,7 @@ empty = ()
 point = (3,5)
 colors = ("red", "green", "blue")
 
-colors[1] = "brown"
+#colors[1] = "brown"
 
 print(colors[0:2])
 
@@ -285,14 +285,14 @@ if x > 5:  # SyntaxError
 
 
 # Division by zero
-result = 10 / 0  # ZeroDivisionError
+#result = 10 / 0  # ZeroDivisionError
 
 score = 4
 # Variable doesn't exist
 print(score)  # NameError
 
 # Wrong type
-"hello" + 5  # TypeError
+#"hello" + 5  # TypeError
 
 try:
     result = 10/0
@@ -461,3 +461,14 @@ cat = Cat(name="Whiskers")
 print(generic.make_sound())  # Something makes a sound
 print(dog.make_sound())      # Buddy barks: Woof!
 print(cat.make_sound())      # Whiskers meows: Meow!
+
+#======================================
+
+import os
+
+# Read from environment
+api_key = os.environ.get('API_KEY')
+database = os.environ.get('DATABASE_NAME', 'default.db')
+
+print(f"Using database: {database}")
+print(f"Using api_key: {api_key}")
